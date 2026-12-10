@@ -4,4 +4,6 @@ Hi, I'm Dejan, a developer based in Berlin. In a previous life, I was a full-sta
 
 These days I care less about the tools and processes and more about the outcome: software that's fast and simple to use. I'm currently building end-to-end projects, from UI to data pipelines.
 
-I love discovering new music while I'm developing, so I built [Omni Radio](https://omniradio.app), ad-free internet radio app. It's a PWA, so you can use it in your browser or install it like a desktop app.
+### Personal projects
+
+[Omni Radio](https://omniradio.app) - I love discovering new music while I'm developing, so I built an ad-free internet radio app. It's a PWA, so you can use it in your browser or install it like a desktop app.
