@@ -8,6 +8,6 @@ These days I care less about the tools and processes and more about the outcome:
 
 [Luka](https://github.com/dejan/luka) — My younger son is learning programming and electronics, so I built a simple IDE that lets him program Arduino with Blockly. Now I use it more than he does.
 
-[OmniRadio](https://omniradio.app) — I love discovering new music while I'm developing, so I built an ad-free internet radio app. It's a PWA, so you can use it in your browser or install it like a desktop app.
+[Omni Radio](https://dejan.github.io/omniradio/) — I love discovering new music while I'm developing, so I built an ad-free internet radio app. It's a PWA, so you can use it in your browser or install it like a desktop app.
 
 [RailsPanel](https://github.com/dejan/rails_panel) — A Chrome extension that shows Rails request details, such as the controller, params, SQL queries and view rendering times, right in your browser's developer tools. It's not in active development right now, but I'm working on a secret successor.
